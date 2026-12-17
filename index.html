@@ -1,48 +1,92 @@
- <html>
-        <head>
-            <title>capybaras</title>
-            <body>
-                Hello capybaras are semi-aquatic mammals native to south america. they are the largest rodents in the world, weighing in at around 60-175 lbs and measuring roughly 3-5 feet long. they spend their days swimming and eating a variety of grasses, aquatic plants, reeds, grains, melons, and squashes. 
-            </body>
-            <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
-            <script type="text/javascript" src="https://static.codehs.com/gulp/80550f5fc4071985bfef352d04f005ca3de931d3/chs-js-lib/chs.js"></script>
-            <style>
-                canvas {
-                    border: 1px solid 
-black;
-                    display: inline-block;
-                    vertical-align: top;
-                }
-                pre {
-                    border: 1px solid 
-black;
-                    display: inline-block;
-                    width: 400px;
-                    height: 500px;
-                    background-color: 
-#F5F5F5;
-                }
-            </style>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Capybaras</title>
+        <style>
+            body {
+                background-color: #F2D4CC;
+                font-family: Monaco, sans-serif;
+            }
+            
+            h1 {
+                color: #FF96C5;
+                font-weight: bold;
+                text-align: center;
+            }
+            
+            h2 {
+                color: #FF96C5;
+            }
+            
+            table {
+                background-color: White;
+            }
+            
+            th {
+                background-color: #FF828B;
+                color: White;
+            }
+
+            #copyright {
+                font-size: 12px;
+                text-align: center;
+            }
+
+            .highlight {
+                color: #FF828B;
+                font-weight: bold;
+            }
+        </style>       
     </head>
     <body>
-        <h1>all about capybaras!!<br></h1>
-        <h4>capybaras are semi-aquatic mammals native to south america. they are the largest rodents in the world, weighing in at around 60-175 lbs and measuring roughly 3-5 feet long. they spend their days swimming and eating a variety of grasses, aquatic plants, reeds, grains, melons, and squashes. </h4>
-        <canvas
-        width="400"
-        height="500"
-        class="codehs-editor-canvas"></canvas>
-        <pre id="console"></pre>
+        <h1>All About Capybaras!</h1>
+        
+        <p>Capybaras are semi-aquatic mammals native to South America. They are the <span class="highlight">largest rodents in the world</span>, weighing in at around 60-175 pounds and measuring roughly 3-5 feet long. Capybaras spend their days swimming and eating a variety of foods.</p>
 
-        <script>
-            window.onload = function() {
-                // Your code goes here
-                if (typeof start === 'function') {
-                    start();
-                }
-            };
-        </script>
-                <a https://www.nationalgeographic.com/animals/mammals/facts/cabybara-facts>
-                    national geographic
-                </a>
+        <h2>Capybara Diet</h2>
+        <ul>
+            <li>Grasses</li>
+            <li class="highlight">Aquatic Plants</li>
+            <li>Reeds</li>
+            <li>Grains</li>
+            <li class="highlight">Melons and squashes</li>
+        </ul>
+
+        <h2>Capybara Quick Facts</h2>
+        <table border="1">
+            <tr>
+                <th>Fact</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td>Scientific Name</td>
+                <td>Hydrochoerus hydrochaeris</td>
+            </tr>
+            <tr>
+                <td>Diet</td>
+                <td>Herbivore</td>
+            </tr>
+            <tr>
+                <td>Group Name</td>
+                <td>Herd</td>
+            </tr>
+            <tr>
+                <td>Average Lifespan</td>
+                <td>Up to 7 years</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <img src="capybara.jpeg" alt="A capybara enjoying a watermelon" width="350">
+        
+        <p>
+            <strong>Source:</strong> 
+            <a href="https://nationalgeographic.com" target="_blank">National Geographic</a>
+        </p>
+
+        <footer id="copyright">
+            <p>&copy; 1996&ndash;2015 National Geographic Society &copy; 2015&ndash;2026 National Geographic Partners, LLC</p>
+        </footer>
     </body>
 </html>
